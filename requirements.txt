@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+zenml[local]
+zenml[server]==0.94.1
+scikit-learn
+ipykernel
+pytest
+fastapi
